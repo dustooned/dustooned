@@ -22,7 +22,7 @@ export const SITE_NOTICE = {
 
 export const EXTERNAL_LINKS = {
   sequential: "https://www.staytoonedgfx.com/",
-  education: "https://www.lbcc.edu/digitalmedia"
+  education: "http://roughpass.xyz/"
 };
 
 // Homepage hero. Drop a real webm video path into videoSrc when it's ready —
@@ -45,7 +45,7 @@ export const navItems = [
   { label: "Illustration", href: "/illustration" },
   { label: "Sequential", href: EXTERNAL_LINKS.sequential, external: true },
   { label: "Interactive", href: "/interactive" },
-  { label: "Education", href: EXTERNAL_LINKS.education, external: true, future: true },
+  { label: "Education", href: EXTERNAL_LINKS.education, external: true },
   { label: "Journal", href: "/journal" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" }
