@@ -36,7 +36,7 @@ export const HERO = {
 // "portrait.jpg") and set src below — until then the About page falls back
 // to a placeholder avatar.
 export const ABOUT_PORTRAIT = {
-  src: "",
+  src: "/images/site/portrait.webp",
   alt: "Portrait of Dustin / T’, the artist and educator behind Dustooned."
 };
 
